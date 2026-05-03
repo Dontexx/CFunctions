@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\CFunctions\bin\Debug\net8.0\CFunctions.exe
+C:\Users\User\Desktop\CFunctions\bin\Debug\net8.0\CFunctions.deps.json
+C:\Users\User\Desktop\CFunctions\bin\Debug\net8.0\CFunctions.runtimeconfig.json
+C:\Users\User\Desktop\CFunctions\bin\Debug\net8.0\CFunctions.dll
+C:\Users\User\Desktop\CFunctions\bin\Debug\net8.0\CFunctions.pdb
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\CFunctions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\CFunctions.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\CFunctions.AssemblyInfo.cs
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\CFunctions.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\CFunctions.dll
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\refint\CFunctions.dll
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\CFunctions.pdb
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\CFunctions.genruntimeconfig.cache
+C:\Users\User\Desktop\CFunctions\obj\Debug\net8.0\ref\CFunctions.dll
